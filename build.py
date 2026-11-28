@@ -242,7 +242,9 @@ def collect(folder: Path, idx: int = 0) -> dict | None:
         "tag_en": info.get("tag_en", ""),
         # object-position обложки: кадр обрезается под плитку, а не наоборот
         "focus": info.get("focus", ""),
-        "wide": info.get("wide", "").strip().lower() in YES,
+        "wide": info.get("wide", "").strip().lower() in YES or info.get("wide", "").strip().isdigit(),
+        # сколько колонок занимает широкая плитка на полном экране; по умолчанию две
+        "wspan": int(info["wide"].strip()) if info.get("wide", "").strip().isdigit() else 0,
         "hero": info.get("hero", "").strip().lower() in YES,
         "col": info.get("col", "").strip(),
         "morder": info.get("morder", "").strip(),
@@ -290,12 +292,38 @@ def collect(folder: Path, idx: int = 0) -> dict | None:
     if videos:
         project["dur"] = info.get("dur") or probe_duration(ROOT / project["video"])
 
+    # живая обложка: слои поверх кадра, пока на плитку не навели курсор.
+    # Описаны в _live.json рядом с работой: шум, сдвиг оттенка, вращение,
+    # пульс, покачивание, моргание. Координаты — в пикселях обложки
+    live = folder / "_live.json"
+    if live.exists():
+        cfg = json.loads(live.read_text(encoding="utf-8"))
+        for part in cfg.get("parts", []):
+            for k in ("src", "mask"):
+                if part.get(k):
+                    part[k] = rel(folder / part[k])
+            for layer in part.get("layers", []):     # слои внутри одной части (мяч)
+                if layer.get("src"):
+                    layer["src"] = rel(folder / layer["src"])
+        project["live"] = cfg
+
     if cover_en:
         project["en"]["poster"] = rel(cover_en)
         project["en"]["posterAr"] = probe_ar(cover_en)
     if video_en:
         project["en"]["video"] = rel(video_en)
         project["en"]["videoAr"] = probe_ar(video_en)
+
+    # Метка версии к адресам роликов и обложек: файл заменили под тем же
+    # именем — адрес меняется, и браузер не показывает старую копию из памяти
+    for k in ("video", "preview", "poster"):
+        if project.get(k):
+            mt = int((ROOT / project[k]).stat().st_mtime)
+            project[k] = f"{project[k]}?v={mt}"
+    if project["en"].get("video"):
+        project["en"]["video"] += f"?v={int((ROOT / project['en']['video']).stat().st_mtime)}"
+    if project["en"].get("poster"):
+        project["en"]["poster"] += f"?v={int((ROOT / project['en']['poster']).stat().st_mtime)}"
 
     # Пропорцию задает СЕТКА, а не файл: плитки должны быть разной высоты,
     # иначе галерея выглядит как таблица. Обложку под плитку подрезает

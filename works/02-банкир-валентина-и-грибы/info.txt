@@ -13,3 +13,4 @@
 описание: Как русская женщина научила американца есть грибы и запустила психоделическую революцию
 описание en: How a Russian woman taught an American to eat mushrooms and set off a psychedelic revolution
 телефон: 3
+колонка: 3

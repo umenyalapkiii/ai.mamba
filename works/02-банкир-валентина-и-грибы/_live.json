@@ -1,0 +1,39 @@
+{
+ "size": [
+  941,
+  1672
+ ],
+ "parts": [
+  {
+   "src": "cover.webp",
+   "box": [
+    0,
+    0,
+    941,
+    1672
+   ],
+   "fx": "psy",
+   "mask": "_live-mask.png"
+  },
+  {
+   "src": "_live-eye1.webp",
+   "box": [
+    321,
+    782,
+    383,
+    844
+   ],
+   "fx": "spin"
+  },
+  {
+   "src": "_live-eye2.webp",
+   "box": [
+    577,
+    790,
+    639,
+    852
+   ],
+   "fx": "spin"
+  }
+ ]
+}

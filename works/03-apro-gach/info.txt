@@ -17,3 +17,4 @@
 подзаголовок en: Music concept / Korean producer
 достижение: Лайк и комментарий от артиста
 достижение en: Liked and commented on by the artist
+колонка: 2

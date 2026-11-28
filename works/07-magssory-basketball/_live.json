@@ -1,0 +1,26 @@
+{
+ "size": [
+  1116,
+  2000
+ ],
+ "parts": [
+  {
+   "box": [
+    402,
+    1081,
+    854,
+    1533
+   ],
+   "mask": "_live-ball-mask.png",
+   "layers": [
+    {
+     "src": "_live-ball-base.webp"
+    },
+    {
+     "src": "_live-ball-detail.webp",
+     "fx": "roll"
+    }
+   ]
+  }
+ ]
+}

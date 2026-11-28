@@ -1,0 +1,28 @@
+{
+ "size": [
+  1100,
+  1375
+ ],
+ "parts": [
+  {
+   "src": "_live-blink.webp",
+   "box": [
+    630,
+    201,
+    733,
+    263
+   ],
+   "fx": "blink"
+  },
+  {
+   "src": "_live-press.webp",
+   "box": [
+    362,
+    1116,
+    734,
+    1170
+   ],
+   "fx": "press"
+  }
+ ]
+}

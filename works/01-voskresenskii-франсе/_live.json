@@ -1,0 +1,19 @@
+{
+ "grain": true,
+ "size": [
+  943,
+  1668
+ ],
+ "parts": [
+  {
+   "src": "_live-glow.webp",
+   "box": [
+    458,
+    0,
+    943,
+    1364
+   ],
+   "fx": "glow"
+  }
+ ]
+}

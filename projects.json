@@ -20,8 +20,9 @@
     "tag_en": "concept · music · mixed media",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "",
+    "col": "1",
     "morder": "2",
     "mratio": "",
     "link": "",
@@ -33,12 +34,31 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/01-voskresenskii-франсе/video.mp4",
+    "video": "works/01-voskresenskii-франсе/video.mp4?v=1793986643",
     "videoAr": 0.5625,
-    "preview": "works/01-voskresenskii-франсе/preview.mp4",
-    "poster": "works/01-voskresenskii-франсе/cover.webp",
+    "preview": "works/01-voskresenskii-франсе/preview.mp4?v=1793987935",
+    "poster": "works/01-voskresenskii-франсе/cover.webp?v=1793981364",
     "posterAr": 0.5653,
     "dur": "0:12",
+    "live": {
+      "grain": true,
+      "size": [
+        943,
+        1668
+      ],
+      "parts": [
+        {
+          "src": "works/01-voskresenskii-франсе/_live-glow.webp",
+          "box": [
+            458,
+            0,
+            943,
+            1364
+          ],
+          "fx": "glow"
+        }
+      ]
+    },
     "ratio": "9/16"
   },
   {
@@ -62,8 +82,9 @@
     "tag_en": "cinematic · science · animation",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "",
+    "col": "3",
     "morder": "3",
     "mratio": "",
     "link": "",
@@ -74,12 +95,51 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/02-банкир-валентина-и-грибы/video.mp4",
+    "video": "works/02-банкир-валентина-и-грибы/video.mp4?v=1793986683",
     "videoAr": 1.7741,
-    "preview": "works/02-банкир-валентина-и-грибы/preview.mp4",
-    "poster": "works/02-банкир-валентина-и-грибы/cover.webp",
+    "preview": "works/02-банкир-валентина-и-грибы/preview.mp4?v=1793987937",
+    "poster": "works/02-банкир-валентина-и-грибы/cover.webp?v=1793981365",
     "posterAr": 0.5628,
     "dur": "2:04",
+    "live": {
+      "size": [
+        941,
+        1672
+      ],
+      "parts": [
+        {
+          "src": "works/02-банкир-валентина-и-грибы/cover.webp",
+          "box": [
+            0,
+            0,
+            941,
+            1672
+          ],
+          "fx": "psy",
+          "mask": "works/02-банкир-валентина-и-грибы/_live-mask.png"
+        },
+        {
+          "src": "works/02-банкир-валентина-и-грибы/_live-eye1.webp",
+          "box": [
+            321,
+            782,
+            383,
+            844
+          ],
+          "fx": "spin"
+        },
+        {
+          "src": "works/02-банкир-валентина-и-грибы/_live-eye2.webp",
+          "box": [
+            577,
+            790,
+            639,
+            852
+          ],
+          "fx": "spin"
+        }
+      ]
+    },
     "ratio": "9/16"
   },
   {
@@ -103,8 +163,9 @@
     "tag_en": "concept · music · mixed media",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "",
+    "col": "2",
     "morder": "4",
     "mratio": "",
     "link": "",
@@ -117,12 +178,40 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/03-apro-gach/video.mp4",
+    "video": "works/03-apro-gach/video.mp4?v=1793986688",
     "videoAr": 1.7778,
-    "preview": "works/03-apro-gach/preview.mp4",
-    "poster": "works/03-apro-gach/cover.webp",
+    "preview": "works/03-apro-gach/preview.mp4?v=1793987939",
+    "poster": "works/03-apro-gach/cover.webp?v=1793985988",
     "posterAr": 0.5625,
     "dur": "0:09",
+    "live": {
+      "size": [
+        720,
+        1280
+      ],
+      "parts": [
+        {
+          "src": "works/03-apro-gach/_live-plate.webp",
+          "box": [
+            0,
+            760,
+            380,
+            1280
+          ]
+        },
+        {
+          "src": "works/03-apro-gach/_live-gopher.webp",
+          "box": [
+            0,
+            780,
+            360,
+            1280
+          ],
+          "fx": "dance",
+          "origin": "48.6% 100%"
+        }
+      ]
+    },
     "ratio": "9/16"
   },
   {
@@ -146,8 +235,9 @@
     "tag_en": "live action and animation",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "",
+    "col": "4",
     "morder": "7",
     "mratio": "",
     "link": "",
@@ -160,59 +250,145 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/04-граффити-бро/video.mp4",
+    "video": "works/04-граффити-бро/video.mp4?v=1795641431",
     "videoAr": 1.7778,
-    "preview": "works/04-граффити-бро/preview.mp4",
-    "poster": "works/04-граффити-бро/cover.webp",
+    "preview": "works/04-граффити-бро/preview.mp4?v=1795901029",
+    "poster": "works/04-граффити-бро/cover.webp?v=1793981368",
     "posterAr": 0.75,
     "dur": "0:23",
-    "ratio": "3/4"
+    "live": {
+      "size": [
+        1086,
+        1448
+      ],
+      "parts": [
+        {
+          "src": "works/04-граффити-бро/_live-star1.webp",
+          "box": [
+            254,
+            508,
+            546,
+            792
+          ],
+          "fx": "pulse",
+          "origin": "50.3% 50.4%"
+        },
+        {
+          "src": "works/04-граффити-бро/_live-star2.webp",
+          "box": [
+            566,
+            405,
+            853,
+            687
+          ],
+          "fx": "pulse pulse--late",
+          "origin": "50.5% 49.6%"
+        }
+      ]
+    },
+    "ratio": "9/16"
   },
   {
-    "slug": "vse-bez-uma-ot-nasti",
-    "folder": "works/05-все-без-ума-от-насти",
-    "type": "video",
-    "title": "Все без ума от Насти",
-    "sub": "Мокьюментари",
-    "desc": "Мои бывшие дают показания 💅😭",
+    "slug": "antoha-ms-kroshevo",
+    "folder": "works/05-antoha-ms-kroshevo",
+    "type": "photos",
+    "title": "Антоха МС, фестиваль «Крошево»",
+    "sub": "",
+    "desc": "Здесь будет описание проекта: идея, задача и чем эта работа отличается.",
     "win": "",
     "role": "идея, режиссура, монтаж",
     "stack": "",
     "year": "2026",
     "client": "",
     "category": "",
-    "genre": "cine",
+    "genre": "photo",
     "genres": [
-      "cine"
+      "photo"
     ],
-    "tag": "синематик · реализм",
-    "tag_en": "cinematic · live action",
+    "tag": "концепт",
+    "tag_en": "concept",
     "focus": "",
     "wide": false,
-    "hero": true,
-    "col": "",
-    "morder": "5",
+    "wspan": 0,
+    "hero": false,
+    "col": "2",
+    "morder": "10",
     "mratio": "",
     "link": "",
     "en": {
-      "title": "There's Something About Nastya",
-      "sub": "Mockumentary",
-      "desc": "My exes give their testimony 💅😭",
-      "poster": "works/05-все-без-ума-от-насти/cover-en.webp",
-      "posterAr": 0.6709,
-      "video": "works/05-все-без-ума-от-насти/video-en.mp4",
-      "videoAr": 1.7778
+      "title": "Antoha MC, Kroshevo festival",
+      "desc": "Project description goes here: the idea, the brief and what makes this one different."
     },
-    "photos": [],
-    "photosAr": [],
+    "photos": [
+      "works/05-antoha-ms-kroshevo/01.webp",
+      "works/05-antoha-ms-kroshevo/02.webp",
+      "works/05-antoha-ms-kroshevo/03.webp",
+      "works/05-antoha-ms-kroshevo/04.webp",
+      "works/05-antoha-ms-kroshevo/05.webp",
+      "works/05-antoha-ms-kroshevo/06.webp",
+      "works/05-antoha-ms-kroshevo/07.webp"
+    ],
+    "photosAr": [
+      0.8,
+      0.8007,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8007
+    ],
     "hasCase": false,
-    "video": "works/05-все-без-ума-от-насти/video.mp4",
-    "videoAr": 1.7778,
-    "preview": "works/05-все-без-ума-от-насти/preview.mp4",
-    "poster": "works/05-все-без-ума-от-насти/cover.webp",
-    "posterAr": 0.6709,
-    "dur": "1:12",
-    "ratio": "2/3"
+    "poster": "works/05-antoha-ms-kroshevo/cover.webp?v=1793985975",
+    "posterAr": 0.8,
+    "live": {
+      "size": [
+        820,
+        1025
+      ],
+      "parts": [
+        {
+          "fx": "glint",
+          "box": [
+            289,
+            312,
+            381,
+            404
+          ],
+          "delay": "0.6s"
+        },
+        {
+          "fx": "glint",
+          "box": [
+            590,
+            424,
+            682,
+            516
+          ],
+          "delay": "4.1s"
+        },
+        {
+          "fx": "glint",
+          "box": [
+            386,
+            338,
+            478,
+            430
+          ],
+          "delay": "7.6s"
+        },
+        {
+          "fx": "glint",
+          "box": [
+            506,
+            450,
+            598,
+            542
+          ],
+          "delay": "11.1s"
+        }
+      ]
+    },
+    "ratio": "4/5"
   },
   {
     "slug": "mety-petr-osipov",
@@ -233,8 +409,9 @@
     "tag_en": "concept · stylised",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "1",
+    "col": "2",
     "morder": "9",
     "mratio": "",
     "link": "",
@@ -245,7 +422,7 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/06-меты-петр-осипов/1.mp4",
+    "video": "works/06-меты-петр-осипов/1.mp4?v=1793986464",
     "videoAr": 0.8,
     "clips": [
       "works/06-меты-петр-осипов/1.mp4",
@@ -268,10 +445,38 @@
       "works/06-меты-петр-осипов/_kadr-04.jpg",
       "works/06-меты-петр-осипов/_kadr-05.jpg"
     ],
-    "preview": "works/06-меты-петр-осипов/preview.mp4",
-    "poster": "works/06-меты-петр-осипов/cover.webp",
+    "preview": "works/06-меты-петр-осипов/preview.mp4?v=1793988261",
+    "poster": "works/06-меты-петр-осипов/cover.webp?v=1793981367",
     "posterAr": 0.8,
     "dur": "0:02",
+    "live": {
+      "size": [
+        1100,
+        1375
+      ],
+      "parts": [
+        {
+          "src": "works/06-меты-петр-осипов/_live-blink.webp",
+          "box": [
+            630,
+            201,
+            733,
+            263
+          ],
+          "fx": "blink"
+        },
+        {
+          "src": "works/06-меты-петр-осипов/_live-press.webp",
+          "box": [
+            362,
+            1116,
+            734,
+            1170
+          ],
+          "fx": "press"
+        }
+      ]
+    },
     "ratio": "4/5"
   },
   {
@@ -295,8 +500,9 @@
     "tag_en": "commercial · live action",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "2",
+    "col": "1",
     "morder": "8",
     "mratio": "",
     "link": "",
@@ -309,66 +515,39 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/07-magssory-basketball/video.mp4",
+    "video": "works/07-magssory-basketball/video.mp4?v=1793986726",
     "videoAr": 1.7778,
-    "preview": "works/07-magssory-basketball/preview.mp4",
-    "poster": "works/07-magssory-basketball/cover.webp",
+    "preview": "works/07-magssory-basketball/preview.mp4?v=1793987943",
+    "poster": "works/07-magssory-basketball/cover.webp?v=1793983804",
     "posterAr": 0.558,
     "dur": "0:20",
-    "ratio": "9/16"
-  },
-  {
-    "slug": "antoha-ms-kroshevo",
-    "folder": "works/08-antoha-ms-kroshevo",
-    "type": "photos",
-    "title": "Антоха МС, фестиваль «Крошево»",
-    "sub": "",
-    "desc": "Здесь будет описание проекта: идея, задача и чем эта работа отличается.",
-    "win": "",
-    "role": "идея, режиссура, монтаж",
-    "stack": "",
-    "year": "2026",
-    "client": "",
-    "category": "",
-    "genre": "music",
-    "genres": [
-      "music"
-    ],
-    "tag": "концепт",
-    "tag_en": "concept",
-    "focus": "",
-    "wide": false,
-    "hero": false,
-    "col": "3",
-    "morder": "10",
-    "mratio": "",
-    "link": "",
-    "en": {
-      "title": "Antoha MC, Kroshevo festival",
-      "desc": "Project description goes here: the idea, the brief and what makes this one different."
+    "live": {
+      "size": [
+        1116,
+        2000
+      ],
+      "parts": [
+        {
+          "box": [
+            402,
+            1081,
+            854,
+            1533
+          ],
+          "mask": "works/07-magssory-basketball/_live-ball-mask.png",
+          "layers": [
+            {
+              "src": "works/07-magssory-basketball/_live-ball-base.webp"
+            },
+            {
+              "src": "works/07-magssory-basketball/_live-ball-detail.webp",
+              "fx": "roll"
+            }
+          ]
+        }
+      ]
     },
-    "photos": [
-      "works/08-antoha-ms-kroshevo/01.webp",
-      "works/08-antoha-ms-kroshevo/02.webp",
-      "works/08-antoha-ms-kroshevo/03.webp",
-      "works/08-antoha-ms-kroshevo/04.webp",
-      "works/08-antoha-ms-kroshevo/05.webp",
-      "works/08-antoha-ms-kroshevo/06.webp",
-      "works/08-antoha-ms-kroshevo/07.webp"
-    ],
-    "photosAr": [
-      0.8,
-      0.8007,
-      0.8,
-      0.8,
-      0.8,
-      0.8,
-      0.8007
-    ],
-    "hasCase": false,
-    "poster": "works/08-antoha-ms-kroshevo/cover.webp",
-    "posterAr": 0.8,
-    "ratio": "4/5"
+    "ratio": "9/16"
   },
   {
     "slug": "bonya-so-exotic",
@@ -392,8 +571,9 @@
     "tag_en": "commercial · beauty · live action",
     "focus": "",
     "wide": false,
+    "wspan": 0,
     "hero": false,
-    "col": "4",
+    "col": "5",
     "morder": "6",
     "mratio": "",
     "link": "",
@@ -406,12 +586,15 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/09-bonya-so-exotic/video.mp4",
+    "video": "works/09-bonya-so-exotic/video.mp4?v=1794425332",
     "videoAr": 0.5625,
-    "preview": "works/09-bonya-so-exotic/preview.mp4",
-    "poster": "works/09-bonya-so-exotic/cover.webp",
+    "preview": "works/09-bonya-so-exotic/preview.mp4?v=1794425334",
+    "poster": "works/09-bonya-so-exotic/cover.webp?v=1794261759",
     "posterAr": 0.5595,
     "dur": "0:10",
+    "live": {
+      "snow": 14
+    },
     "ratio": "9/16"
   },
   {
@@ -437,8 +620,9 @@
     "tag_en": "commercial · cinematic · beauty · live action",
     "focus": "",
     "wide": true,
+    "wspan": 3,
     "hero": false,
-    "col": "5",
+    "col": "3",
     "morder": "1",
     "mratio": "4/3",
     "link": "",
@@ -451,12 +635,15 @@
     "photos": [],
     "photosAr": [],
     "hasCase": false,
-    "video": "works/10-bonya-malenkaya-ledi/video.mp4",
+    "video": "works/10-bonya-malenkaya-ledi/video.mp4?v=1794261763",
     "videoAr": 1.7778,
-    "preview": "works/10-bonya-malenkaya-ledi/preview.mp4",
-    "poster": "works/10-bonya-malenkaya-ledi/cover.webp",
+    "preview": "works/10-bonya-malenkaya-ledi/preview.mp4?v=1794261822",
+    "poster": "works/10-bonya-malenkaya-ledi/cover.webp?v=1794262592",
     "posterAr": 1.5007,
     "dur": "0:32",
-    "ratio": "3/2"
+    "live": {
+      "grain": true
+    },
+    "ratio": "173/100"
   }
 ]

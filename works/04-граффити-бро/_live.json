@@ -1,0 +1,30 @@
+{
+ "size": [
+  1086,
+  1448
+ ],
+ "parts": [
+  {
+   "src": "_live-star1.webp",
+   "box": [
+    254,
+    508,
+    546,
+    792
+   ],
+   "fx": "pulse",
+   "origin": "50.3% 50.4%"
+  },
+  {
+   "src": "_live-star2.webp",
+   "box": [
+    566,
+    405,
+    853,
+    687
+   ],
+   "fx": "pulse pulse--late",
+   "origin": "50.5% 49.6%"
+  }
+ ]
+}

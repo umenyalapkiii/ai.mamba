@@ -12,7 +12,7 @@
 длительность: 0:20
 описание: Динамичные броски баскетболиста в параллель с гаджетами, которые приземляются на зарядку в студии
 описание en: A basketball player's shots cut in parallel with gadgets landing on their chargers in the studio
-колонка: 2
+колонка: 1
 телефон: 8
 подзаголовок: MAGSSORY / премиальные магнитные аксессуары
 подзаголовок en: MAGSSORY / premium magnetic accessories
