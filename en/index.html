@@ -536,6 +536,7 @@ section{scroll-margin-top:calc(var(--nav-h) + 10px)}
 }
 .card__tag{left:9px;max-width:62%;line-height:1.45;white-space:normal}
 .card__tag i{font-style:normal;margin:0 .22em;letter-spacing:0;color:var(--muted)}
+.card__tag span{white-space:nowrap} /* «live action» переносится целиком, а не по словам */
 /* широкая плитка низкая, и чип в две строки съедает ее заметнее, чем
    высокую. Места по ширине там хватает — отдаем его чипу */
 .card--wide .card__tag{max-width:78%}
@@ -1267,8 +1268,9 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 /* кроссовок к строке про хип-хоп: справа, на высоту абзаца, текст его обтекает —
    раньше он стоял в строке и раздвигал ее, последнее слово отрывалось от абзаца */
 .abc__hop{display:flow-root}
-.abc__kick{float:right;width:clamp(74px,6.2vw,104px);height:auto;margin:-2px 0 4px 14px;
-  shape-outside:margin-box;filter:drop-shadow(0 4px 8px rgba(0,0,0,.18))}
+.abc__kick{float:right;width:clamp(74px,6.2vw,104px);height:auto;aspect-ratio:309/298;margin:-2px -4px 6px 22px;
+  filter:drop-shadow(0 4px 8px rgba(0,0,0,.18))}
+/* без shape-outside и lazy: Safari считал обтекание до загрузки картинки, и текст заезжал под кроссовок */
 .abc__girl{display:flex;align-items:center;gap:clamp(6px,1vw,14px);margin:4px 0 2px}
 .abc__girl img{width:clamp(130px,13vw,200px);height:auto;flex:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}
 .abc__say{position:relative;display:inline-block;align-self:center;font-family:var(--display);font-weight:700;text-transform:uppercase;
@@ -1489,7 +1491,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
         <h4 class="abc__h">Taste and a trained eye</h4>
         <p>Trained as an artist: I still make mixed-media work by hand</p>
         <p>Light, color, camera angles, visual language, storytelling: every frame is built on strong references, not generated at random</p>
-        <p class="abc__hop"><img class="abc__kick" src="../assets/stickers/sneaker.webp" alt="" loading="lazy"><span>I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai</span></p>
+        <p class="abc__hop"><img class="abc__kick" src="../assets/stickers/sneaker.webp" alt="" width="309" height="298"><span>I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai</span></p>
         <p>I don’t stick to one style: pop and viral today, niche and weird tomorrow</p>
         <ul class="abc__tags"><li>arthouse & experimental film</li><li>painting</li><li>contemporary art</li><li>theater</li><li>design</li><li>fashion</li><li>music</li></ul>
         <p class="abc__say abc__say--yellow">…and anything that sparks an idea</p>
@@ -1701,7 +1703,8 @@ const arNum = r => { const [a, b] = String(r).split(/[:/]/).map(Number); return 
 const inGenre = (w, k) => (w.genres && w.genres.length ? w.genres : [w.genre]).includes(k);
 /* точку между тегами рисуем своим элементом: так ее отступы не зависят
    от межбуквенного интервала чипа и строка тегов не разъезжается */
-const sep = t => t.replace(/\s*·\s*/g, '<i>·</i>');
+// короткие теги («live action») не рвем по словам, длинные переносятся как обычно
+const sep = t => t.split(/\s*·\s*/).map(x => x.length <= 16 ? `<span>${x}</span>` : x).join('<i>·</i><wbr>');
 /* чип слева вверху: своя подпись из info.txt, иначе название жанра */
 const tagOf = w => {
   if (w.tag) return LANG === 'en' ? (w.tag_en || w.tag) : w.tag;
