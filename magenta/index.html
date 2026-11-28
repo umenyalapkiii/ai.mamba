@@ -628,19 +628,13 @@ section{scroll-margin-top:calc(var(--nav-h) + 10px)}
   100%{transform:scale(1);opacity:1;box-shadow:0 0 0 rgba(255,79,163,0)}
 }
 .pop__burst{position:absolute;left:50%;top:66%;width:0;height:0;pointer-events:none}
-/* живое зерно на портрете — тише, чем у героя: только чтобы лицо и волосы не были «пластиковыми».
-   Края гасит та же маска, что у самого портрета */
+/* живое зерно на портрете — тише, чем у героя, и только овалом вокруг лица и волос:
+   к краям растворяется в черном, без квадратного ореола на фоне */
 .pop-grain{
   position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
   mix-blend-mode:soft-light;opacity:.15;
-  -webkit-mask-image:
-    linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 100%),
-    linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:
-    linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 100%),
-    linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%);
-  mask-composite:intersect;
+  -webkit-mask-image:radial-gradient(ellipse 40% 46% at 50% 44%,#000 0,#000 45%,rgba(0,0,0,.45) 72%,transparent 100%);
+  mask-image:radial-gradient(ellipse 40% 46% at 50% 44%,#000 0,#000 45%,rgba(0,0,0,.45) 72%,transparent 100%);
 }
 .pop__burst i{
   position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;
