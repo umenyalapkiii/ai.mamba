@@ -1,3 +1,18 @@
 {
- "grain": true
+ "grain": true,
+ "size": [
+  1100,
+  733
+ ],
+ "top": [
+  {
+   "src": "_live-text.webp",
+   "box": [
+    179,
+    435,
+    947,
+    507
+   ]
+  }
+ ]
 }

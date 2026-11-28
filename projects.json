@@ -642,7 +642,22 @@
     "posterAr": 1.5007,
     "dur": "0:32",
     "live": {
-      "grain": true
+      "grain": true,
+      "size": [
+        1100,
+        733
+      ],
+      "top": [
+        {
+          "src": "works/10-bonya-malenkaya-ledi/_live-text.webp",
+          "box": [
+            179,
+            435,
+            947,
+            507
+          ]
+        }
+      ]
     },
     "ratio": "173/100"
   }

@@ -430,7 +430,11 @@ section{scroll-margin-top:calc(var(--nav-h) + 10px)}
 .card__live img{position:absolute;display:block;width:auto;height:auto;object-fit:fill;inset:auto}
 /* шум — как зерно на видео: каждые 1/24 с новый кадр мелкого зерна,
    точка в точку экрана, без сдвига картинки. Рисует скрипт в canvas */
-.card__grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:.17}
+.card__grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:.17;
+  z-index:3;transition:opacity .3s}
+/* надпись поверх подложки, зерно — поверх надписи; при наведении уходят, играет ролик */
+.card__live--top{z-index:3;transition:opacity .3s}
+.card:hover .card__live--top,.card:hover .card__grain{opacity:0}
 /* кот: фон перекрашивает шейдер (psyFX) — только кислотные цвета, волны
    идут по форме полос самой обложки от кота к краям */
 .fx-psy{position:absolute;pointer-events:none}
@@ -1742,8 +1746,13 @@ function liveHTML(w) {
       return `<i style="--x:${r(0, 100)}%;--s:${r(2, 5.5)}px;--o:${r(.55, .95)};--d:${d}s;--dl:-${r(0, d)}s;--sw:${r(6, 16)}px"></i>`;
     }).join('') + '</span>';
   }
-  if (!lv.parts || !lv.size) return grain + snow;
+  if (!lv.size) return grain + snow;
   const [W, H] = lv.size, pc = v => (v * 100).toFixed(3) + '%';
+  /* слои поверх темной подложки: надпись на обложке не должна темнеть под ней */
+  const top = (lv.top && lv.top.length) ? `<span class="card__live card__live--top" aria-hidden="true" style="--ar:${(W / H).toFixed(4)}">` +
+    lv.top.map(t => { const [a, b, c, d] = t.box;
+      return `<img src="${t.src}" alt="" loading="lazy" style="left:${pc(a / W)};top:${pc(b / H)};width:${pc((c - a) / W)};height:${pc((d - b) / H)}">`; }).join('') + '</span>' : '';
+  if (!lv.parts || !lv.parts.length) return top + grain + snow;
   const fxOf = fx => fx ? fx.split(' ').map(c => c.startsWith('pulse--') ? c : 'fx-' + c).join(' ') : '';
   const parts = lv.parts.map(pt => {
     const [x0, y0, x1, y1] = pt.box;
@@ -1763,7 +1772,7 @@ function liveHTML(w) {
     if (!pt.src) return `<span class="${fxOf(pt.fx)}" style="${st}"></span>`;
     return `<img class="${fxOf(pt.fx)}" src="${pt.src}" alt="" loading="lazy" style="${st}">`;
   }).join('');
-  return `<span class="card__live" aria-hidden="true" style="--ar:${(W / H).toFixed(4)}">${parts}</span>${grain}${snow}`;
+  return `<span class="card__live" aria-hidden="true" style="--ar:${(W / H).toFixed(4)}">${parts}</span>${top}${grain}${snow}`;
 }
 
 /* Шум как на видео. Один раз рисуется квадрат 256×256 мелкого зерна
@@ -2057,8 +2066,10 @@ fetch('projects.json', { cache: 'no-store' })
       }
       ONE.forEach(k => { if (w[k]) w[k] = abs(w[k]); });
       MANY.forEach(k => { if (w[k]) w[k] = w[k].map(abs); });
-      if (w.live && w.live.parts) {
-        w.live = {...w.live, parts: w.live.parts.map(pt => ({...pt,
+      if (w.live) {
+        w.live = {...w.live,
+          top: (w.live.top || []).map(t => ({...t, src: abs(t.src)})),
+          parts: (w.live.parts || []).map(pt => ({...pt,
           src: pt.src ? abs(pt.src) : '', mask: pt.mask ? abs(pt.mask) : '',
           layers: (pt.layers || []).map(l => ({...l, src: abs(l.src)}))}))};
       }

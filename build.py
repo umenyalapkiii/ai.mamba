@@ -305,6 +305,10 @@ def collect(folder: Path, idx: int = 0) -> dict | None:
             for layer in part.get("layers", []):     # слои внутри одной части (мяч)
                 if layer.get("src"):
                     layer["src"] = rel(folder / layer["src"])
+        # «top» — слои поверх темной подложки под подписью (надпись на обложке)
+        for part in cfg.get("top", []):
+            if part.get("src"):
+                part["src"] = rel(folder / part["src"])
         project["live"] = cfg
 
     if cover_en:
