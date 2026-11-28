@@ -10,7 +10,7 @@
 стек:
 клиент:
 длительность:
-описание: Здесь будет описание проекта: идея, задача и чем эта работа отличается.
-описание en: Project description goes here: the idea, the brief and what makes this one different.
+описание: 26 сентября 2026 Антоха МС выступил на «Крошеве» — фестивале в Боровичах, где всем городом рубят капусту на зиму. Серия кадров по мотивам
+описание en: On 26 September 2026 Antoha MC played Kroshevo, a festival in Borovichi where the whole town chops cabbage for winter. A series of frames inspired by it
 колонка: 2
 телефон: 10

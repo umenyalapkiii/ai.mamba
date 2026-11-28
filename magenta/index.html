@@ -834,6 +834,32 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 .meta__row{display:grid;grid-template-columns:96px 1fr;gap:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
 .meta__k{color:var(--muted-dim)}
 
+/* ---- окно проекта целиком в экране (десктоп) ----
+   Горизонтальный ролик: кадр сверху, подпись снизу в две колонки, и ширина
+   окна подбирается так, чтобы кадр и подпись вместе влезли по высоте.
+   Вертикальный: кадр на всю высоту экрана, подпись колонкой справа.
+   Размеры считает fitModal(), CSS только раскладывает. */
+@media (min-width:900px){
+  .modal__close{position:fixed;right:18px;top:18px;width:40px;height:40px}
+  .modal__box.is-land{width:var(--bw);max-height:none;overflow:visible}
+  .modal__box.is-land .modal__info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);
+    column-gap:clamp(24px,3vw,48px);align-items:start;padding:clamp(16px,1.8vw,24px) clamp(18px,2.2vw,30px)}
+  .modal__box.is-land #mTitle{grid-column:1;grid-row:1}
+  .modal__box.is-land #mSub{grid-column:1;grid-row:2}
+  .modal__box.is-land #mMeta{grid-column:1;grid-row:3}
+  /* описание и «отклик» идут подряд, не выравниваясь по строкам левой колонки */
+  .modal__box.is-land .modal__txt{grid-column:2;grid-row:1 / span 3;align-self:start}
+  .modal__box.is-land #mDesc{margin-bottom:14px}
+  .modal__box.is-land #mWin{margin:0}
+  .modal__box.is-port{display:flex;width:auto;max-height:none;overflow:visible}
+  .modal__box.is-port .modal__media{flex:none;width:var(--mw);height:var(--mh);min-height:0}
+  .modal__box.is-port .modal__info{flex:none;width:var(--iw);max-height:var(--mh);overflow:auto;
+    border-top:0;border-left:1px solid var(--line-soft);display:flex;flex-direction:column;
+    padding:clamp(22px,2.4vw,34px)}
+  .modal__box.is-port .modal__desc{font-size:15.5px}
+  .modal__box.is-port #mMeta{margin-top:auto;padding-top:18px}
+}
+
 /* ---------- АДАПТИВ ---------- */
 @media (max-width:980px){
   .srv__row{grid-template-columns:28px 1fr}
@@ -939,7 +965,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 
 /* ---------- как идет работа ---------- */
 .flow{position:relative}
-.flow__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.flow__grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .fstep{
   position:relative;overflow:hidden;border:1px solid var(--line);background:var(--panel);
   padding:clamp(16px,2vw,26px);
@@ -963,7 +989,8 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 }
 .fstep:hover b{color:var(--yellow)}
 .fstep span{display:block;color:var(--muted);font-size:var(--fs-body);line-height:1.5}
-@media(max-width:860px){.flow__grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.flow__grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){.flow__grid{grid-template-columns:1fr 1fr}.fstep:last-child{grid-column:1 / -1}}
 @media(max-width:480px){.flow__grid{grid-template-columns:1fr}}
 
 /* ---------- хлопушка: собрана по стикеру из гайдлайнов ---------- */
@@ -1666,22 +1693,27 @@ footer{color:rgba(242,237,239,.4)}
         <div class="fstep">
           <span class="fstep__n">01</span>
           <b data-ru="пишете мне" data-en="you message me">пишете мне</b>
-          <span data-ru="пара слов о задаче, сроке и бюджете" data-en="a few words about the task, timing and budget">пара слов о задаче, сроке и бюджете</span>
+          <span data-ru="пара слов о задаче, сроках и бюджете или сразу бриф" data-en="a few words about the task, timing and budget, or a full brief">пара слов о задаче, сроках и бюджете или сразу бриф</span>
         </div>
         <div class="fstep">
           <span class="fstep__n">02</span>
           <b data-ru="созваниваемся" data-en="we get on a call">созваниваемся</b>
-          <span data-ru="разбираемся, что нужно на самом деле, и фиксируем условия" data-en="we work out what you actually need, and agree the terms">разбираемся, что нужно на самом деле, и фиксируем условия</span>
+          <span data-ru="разбираемся, что нужно на самом деле" data-en="we work out what you actually need">разбираемся, что нужно на самом деле</span>
         </div>
         <div class="fstep">
           <span class="fstep__n">03</span>
-          <b data-ru="показываю концепцию" data-en="i show you the concept">показываю концепцию</b>
-          <span data-ru="стиль, раскадровка, первые кадры" data-en="the look, the storyboard, the first frames">стиль, раскадровка, первые кадры</span>
+          <b data-ru="оценка и условия" data-en="we agree the scope">оценка и условия</b>
+          <span data-ru="называю стоимость и сроки, фиксируем договоренности" data-en="budget, timeline and contract, and i’m on it">называю стоимость и сроки, фиксируем договоренности</span>
         </div>
         <div class="fstep">
           <span class="fstep__n">04</span>
+          <b data-ru="показываю концепцию" data-en="i show you the concept">показываю концепцию</b>
+          <span data-ru="стиль, раскадровка, первые генерации" data-en="the look, the storyboard, the first generated frames">стиль, раскадровка, первые генерации</span>
+        </div>
+        <div class="fstep">
+          <span class="fstep__n">05</span>
           <b data-ru="сдаю готовое" data-en="i deliver">сдаю готовое</b>
-          <span data-ru="с правками и в нужных форматах" data-en="revisions included, in the formats you need">с правками и в нужных форматах</span>
+          <span data-ru="производство, правки и финальные файлы в нужных форматах" data-en="production, revisions and final files in every format you need">производство, правки и финальные файлы в нужных форматах</span>
         </div>
       </div>
       <div class="clap">
@@ -1753,6 +1785,7 @@ footer{color:rgba(242,237,239,.4)}
     <div class="modal__info">
       <h3 id="mTitle"></h3>
       <p class="modal__sub" id="mSub" hidden></p>
+      <div class="modal__txt">
       <p class="modal__desc" id="mDesc" hidden></p>
       <div class="win" id="mWin" hidden>
         <span class="win__seal" aria-hidden="true">
@@ -1768,6 +1801,7 @@ footer{color:rgba(242,237,239,.4)}
           <span class="win__k" id="mWinK"></span>
           <span class="win__t" id="mWinT"></span>
         </span>
+      </div>
       </div>
       <div class="meta" id="mMeta"></div>
     </div>
@@ -2207,7 +2241,54 @@ function setBoxAr(ar) {
   mMedia.style.aspectRatio = String(a);
   /* --ar живет на карточке: от него считается и ее ширина, и высота кадра */
   modal.querySelector('.modal__box').style.setProperty('--ar', a.toFixed(4));
+  modalAr = a;
+  fitModal();
 }
+
+/* подгоняем окно под экран: кадр + подпись без прокрутки */
+let modalAr = 1;
+function fitModal() {
+  const box = modal.querySelector('.modal__box'), info = modal.querySelector('.modal__info');
+  const wide = innerWidth >= 900;
+  const side = () => {
+    const iw = Math.max(340, Math.min(440, innerWidth * .3));
+    let mh = availH, mw = mh * modalAr;
+    if (mw + iw > availW) { mw = availW - iw; mh = mw / modalAr; }
+    return {iw, mw, mh};
+  };
+  box.classList.toggle('is-land', wide && modalAr >= 1);
+  box.classList.toggle('is-port', wide && modalAr < 1);
+  if (!wide || !modal.classList.contains('open')) return;
+  const pad = parseFloat(getComputedStyle(modal).paddingTop) || 24;
+  const availH = innerHeight - pad * 2, availW = innerWidth - pad * 2;
+  let land = modalAr >= 1;
+  if (land) {
+    /* ширина зависит от высоты подписи, а высота подписи — от ширины:
+       пара проходов, и цифры сходятся */
+    let w = Math.min(1320, availW);
+    for (let k = 0; k < 3; k++) {
+      box.style.setProperty('--bw', w + 'px');
+      const nw = Math.max(520, Math.min(1320, availW, (availH - info.offsetHeight - 2) * modalAr));
+      if (Math.abs(nw - w) < 2) break;
+      w = nw;
+    }
+    box.style.setProperty('--bw', w + 'px');
+    /* низкий экран: подпись снизу съедает кадр. Если сбоку кадр выходит
+       заметно крупнее — подпись уезжает вправо, как у вертикальных */
+    const sd = side();
+    if (sd.mw * sd.mh > 1.3 * w * (w / modalAr)) {
+      land = false;
+      box.classList.remove('is-land'); box.classList.add('is-port');
+    }
+  }
+  if (!land) {
+    const {iw, mw, mh} = side();
+    box.style.setProperty('--iw', iw + 'px');
+    box.style.setProperty('--mw', Math.round(mw) + 'px');
+    box.style.setProperty('--mh', Math.round(mh) + 'px');
+  }
+}
+addEventListener('resize', fitModal);
 
 function wireCarousel(root, list) {
   const total = list.length;
@@ -2315,6 +2396,7 @@ function openModal(w) {
   }
   modal.classList.add('open');
   document.body.classList.add('locked');
+  fitModal();
   document.getElementById('mClose').focus();
 }
 function closeModal() {

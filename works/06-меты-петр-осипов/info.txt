@@ -10,7 +10,7 @@
 стек:
 клиент:
 длительность:
-описание: Здесь будет описание проекта: идея, задача и чем эта работа отличается.
-описание en: Project description goes here: the idea, the brief and what makes this one different.
+описание: Что, если бы реалити-поток «Метаморфоз» Петра Осипова (где участники рассказывали в сторис о своих бизнесах и прогрессе, а зрители голосовали за любимчиков) был игрой? Концепт серии экранов в стиле ретро-аркады
+описание en: What if Petr Osipov’s Metamorphoses reality cohort, where participants shared their businesses and progress in stories and viewers voted for their favourites, were a game? A concept series of screens in retro arcade style
 колонка: 2
 телефон: 9
