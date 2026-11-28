@@ -1260,6 +1260,11 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 .abc--art{background:#F2F1EE;color:#26252A}
 .abc--art .abc__n{color:var(--pink)}.abc--art .abc__h{color:#0B0B0D}.abc--art .abc__tags li{color:#0B0B0D;border-color:var(--pink)}
 .ab__s{display:inline-block;vertical-align:-.42em;width:2em;height:2em;object-fit:contain;margin-left:.25em}
+/* кроссовок к строке про хип-хоп: справа, на высоту абзаца, текст его обтекает —
+   раньше он стоял в строке и раздвигал ее, последнее слово отрывалось от абзаца */
+.abc__hop{display:flow-root}
+.abc__kick{float:right;width:clamp(74px,6.2vw,104px);height:auto;margin:-2px 0 4px 14px;
+  shape-outside:margin-box;filter:drop-shadow(0 4px 8px rgba(0,0,0,.18))}
 .abc__girl{display:flex;align-items:center;gap:clamp(6px,1vw,14px);margin:4px 0 2px}
 .abc__girl img{width:clamp(130px,13vw,200px);height:auto;flex:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}
 .abc__say{position:relative;display:inline-block;align-self:center;font-family:var(--display);font-weight:700;text-transform:uppercase;
@@ -1471,7 +1476,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
         <div class="abc__top"><svg class="abc__ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="8" fill="#fff" stroke="#0B0B0D" stroke-width="3"/><rect x="13" y="25" width="6" height="11" fill="var(--yellow)" stroke="#0B0B0D" stroke-width="2"/><rect x="21" y="18" width="6" height="18" fill="var(--pink)" stroke="#0B0B0D" stroke-width="2"/><rect x="29" y="12" width="6" height="24" fill="var(--pink)" stroke="#0B0B0D" stroke-width="2"/></svg><span class="abc__n">02 · business</span></div>
         <h4 class="abc__h">I speak business</h4>
         <p>I’ve worked both sides of venture: startups and VC funds</p>
-        <p>I’ve launched and scaled products and projects myself: milestones, metrics, deadlines — we speak the same language</p>
+        <p>I’ve launched and scaled products and projects myself: milestones, metrics, deadlines, the works</p>
         <div class="abc__girl"><img src="../assets/stickers/girl-cool.webp" alt="" loading="lazy" width="640" height="568"><span class="abc__say abc__say--white">I’ve got this</span></div>
         <ul class="abc__tags"><li>product</li><li>business metrics</li><li>project management</li><li>venture</li><li>startups</li></ul>
       </article>
@@ -1480,7 +1485,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
         <h4 class="abc__h">Taste and a trained eye</h4>
         <p>Trained as an artist: I still make mixed-media work by hand</p>
         <p>Light, color, camera angles, visual language, storytelling: every frame is built on strong references, not generated at random</p>
-        <p><span>I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai</span><img class="ab__s" src="../assets/stickers/sneaker.webp" alt="" loading="lazy"></p>
+        <p class="abc__hop"><img class="abc__kick" src="../assets/stickers/sneaker.webp" alt="" loading="lazy"><span>I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai</span></p>
         <p>I don’t stick to one style: pop and viral today, niche and weird tomorrow</p>
         <ul class="abc__tags"><li>arthouse & experimental film</li><li>painting</li><li>contemporary art</li><li>theater</li><li>design</li><li>fashion</li><li>music</li></ul>
         <p class="abc__say abc__say--yellow">…and anything that sparks an idea</p>

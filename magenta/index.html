@@ -1266,6 +1266,11 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 .abc--art{background:#F2F1EE;color:#26252A}
 .abc--art .abc__n{color:var(--pink)}.abc--art .abc__h{color:#0B0B0D}.abc--art .abc__tags li{color:#0B0B0D;border-color:var(--pink)}
 .ab__s{display:inline-block;vertical-align:-.42em;width:2em;height:2em;object-fit:contain;margin-left:.25em}
+/* кроссовок к строке про хип-хоп: справа, на высоту абзаца, текст его обтекает —
+   раньше он стоял в строке и раздвигал ее, последнее слово отрывалось от абзаца */
+.abc__hop{display:flow-root}
+.abc__kick{float:right;width:clamp(74px,6.2vw,104px);height:auto;margin:-2px 0 4px 14px;
+  shape-outside:margin-box;filter:drop-shadow(0 4px 8px rgba(0,0,0,.18))}
 .abc__girl{display:flex;align-items:center;gap:clamp(6px,1vw,14px);margin:4px 0 2px}
 .abc__girl img{width:clamp(130px,13vw,200px);height:auto;flex:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}
 .abc__say{position:relative;display:inline-block;align-self:center;font-family:var(--display);font-weight:700;text-transform:uppercase;
@@ -1604,7 +1609,7 @@ footer{color:rgba(242,237,239,.4)}
         <div class="abc__top"><svg class="abc__ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="8" fill="#fff" stroke="#0B0B0D" stroke-width="3"/><rect x="13" y="25" width="6" height="11" fill="var(--yellow)" stroke="#0B0B0D" stroke-width="2"/><rect x="21" y="18" width="6" height="18" fill="var(--pink)" stroke="#0B0B0D" stroke-width="2"/><rect x="29" y="12" width="6" height="24" fill="var(--pink)" stroke="#0B0B0D" stroke-width="2"/></svg><span class="abc__n" data-ru="02 · бизнес" data-en="02 · business">02 · бизнес</span></div>
         <h4 class="abc__h" data-ru="Говорим на одном языке" data-en="I speak business">Говорим на одном языке</h4>
         <p data-ru="Опыт по обе стороны венчура: стартапы и инвестфонды" data-en="I’ve worked both sides of venture: startups and VC funds">Опыт по обе стороны венчура: стартапы и инвестфонды</p>
-        <p data-ru="Сама запускала и развивала продукты и проекты: этапы, метрики, сроки — мы говорим на одном языке" data-en="I’ve launched and scaled products and projects myself: milestones, metrics, deadlines — we speak the same language">Сама запускала и развивала продукты и проекты: этапы, метрики, сроки — мы говорим на одном языке</p>
+        <p data-ru="Сама запускала и развивала продукты и проекты: этапы, метрики, сроки и вот это все" data-en="I’ve launched and scaled products and projects myself: milestones, metrics, deadlines, the works">Сама запускала и развивала продукты и проекты: этапы, метрики, сроки и вот это все</p>
         <div class="abc__girl"><img src="../assets/stickers/girl-cool.webp" alt="" loading="lazy" width="640" height="568"><span class="abc__say abc__say--white" data-ru="все будет четко" data-en="I’ve got this">все будет четко</span></div>
         <ul class="abc__tags"><li data-ru="продукт" data-en="product">продукт</li><li data-ru="бизнес-метрики" data-en="business metrics">бизнес-метрики</li><li data-ru="управление проектами" data-en="project management">управление проектами</li><li data-ru="венчур" data-en="venture">венчур</li><li data-ru="стартапы" data-en="startups">стартапы</li></ul>
       </article>
@@ -1613,7 +1618,7 @@ footer{color:rgba(242,237,239,.4)}
         <h4 class="abc__h" data-ru="Вкус и насмотренность" data-en="Taste and a trained eye">Вкус и насмотренность</h4>
         <p data-ru="Художественное образование: до сих пор создаю работы руками в смешанной технике" data-en="Trained as an artist: I still make mixed-media work by hand">Художественное образование: до сих пор создаю работы руками в смешанной технике</p>
         <p data-ru="Свет, цвет, ракурсы, визуальный язык, драматургия: каждый кадр собран на основе сильных референсов, а не сгенерирован наугад" data-en="Light, color, camera angles, visual language, storytelling: every frame is built on strong references, not generated at random">Свет, цвет, ракурсы, визуальный язык, драматургия: каждый кадр собран на основе сильных референсов, а не сгенерирован наугад</p>
-        <p><span data-ru="Танцую хип-хоп, пытаюсь не запутаться во всех Аурелиано у Маркеса и могнуть Вонг Кар-Вая по цвету" data-en="I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai">Танцую хип-хоп, пытаюсь не запутаться во всех Аурелиано у Маркеса и могнуть Вонг Кар-Вая по цвету</span><img class="ab__s" src="../assets/stickers/sneaker.webp" alt="" loading="lazy"></p>
+        <p class="abc__hop"><img class="abc__kick" src="../assets/stickers/sneaker.webp" alt="" loading="lazy"><span data-ru="Танцую хип-хоп, пытаюсь не запутаться во всех Аурелиано у Маркеса и могнуть Вонг Кар-Вая по цвету" data-en="I dance hip-hop, try not to lose track of all the Aurelianos in Márquez, and I’m out to out-color Wong Kar-wai">Танцую хип-хоп, пытаюсь не запутаться во всех Аурелиано у Маркеса и могнуть Вонг Кар-Вая по цвету</span></p>
         <p data-ru="Не держусь за один стиль: сегодня — попсово и вирально, завтра — нишево и странно" data-en="I don’t stick to one style: pop and viral today, niche and weird tomorrow">Не держусь за один стиль: сегодня — попсово и вирально, завтра — нишево и странно</p>
         <ul class="abc__tags"><li data-ru="авторское и экспериментальное кино" data-en="arthouse & experimental film">авторское и экспериментальное кино</li><li data-ru="живопись" data-en="painting">живопись</li><li data-ru="современное искусство" data-en="contemporary art">современное искусство</li><li data-ru="театр" data-en="theater">театр</li><li data-ru="дизайн" data-en="design">дизайн</li><li data-ru="мода" data-en="fashion">мода</li><li data-ru="музыка" data-en="music">музыка</li></ul>
         <p class="abc__say abc__say--yellow" data-ru="…и все, что дает творческий импульс" data-en="…and anything that sparks an idea">…и все, что дает творческий импульс</p>
