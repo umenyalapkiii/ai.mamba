@@ -1,7 +1,7 @@
 название: Voskresenskii · Франсе
 название en: Voskresenskii · France
-тег: концепт · музыка · mixed media
-тег en: concept · music · mixed media
+тег: концепт · музыка · mixed media · 3D
+тег en: concept · music · mixed media · 3D
 год: 2026
 жанр: music
 формат: 9/16

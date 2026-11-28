@@ -1,7 +1,7 @@
 название: APRO · GACH (feat. Garzón Robie, DeVita)
 название en: APRO · GACH (feat. Garzón Robie, DeVita)
-тег: концепт · музыка · mixed media
-тег en: concept · music · mixed media
+тег: концепт · музыка · mixed media · motion
+тег en: concept · music · mixed media · motion
 год: 2026
 жанр: music
 формат: 9/16
