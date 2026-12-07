@@ -10,8 +10,8 @@
 стек:
 клиент:
 длительность: 0:18
-описание: Андеграундный концепт к выходу техно-трека. Low-res · ЭЛТ-телевизор · строки развертки · скрытая камера с рук · старая оптика · зерно · неофициально
-описание en: An underground concept for a techno track release. Low-res · CRT TV · scanlines · hidden handheld camera · vintage optics · grain · unofficial
+описание: Андеграундный концепт к выходу техно-трека Нины Кравиц — Frenchman. Low-res · старая оптика · VHS
+описание en: An underground concept for the release of Nina Kraviz's techno track Frenchman. Low-res · vintage optics · VHS
 телефон: 5
 подзаголовок: Андеграундный музыкальный концепт
 подзаголовок en: Underground music concept
