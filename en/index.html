@@ -1034,7 +1034,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 .clap__body{
   position:relative;background:var(--ink);
   border:3px solid var(--cream);border-radius:9px;padding:0 0 9px;
-  pointer-events:auto;cursor:default;overflow:hidden;
+  pointer-events:auto;cursor:pointer;overflow:hidden;
 }
 /* желтая полоса под планкой + своя петля */
 .clap__strip{
@@ -2379,6 +2379,30 @@ const sound = (() => {
       sub.frequency.exponentialRampToValueAtTime(42, c.currentTime + .26);
       env(c, sub, .26, .3); sub.start(); sub.stop(c.currentTime + .31);
     },
+    /* хлопушка: сухой деревянный щелчок планки и короткий отскок.
+       delay — сколько ждать до удара: анимация планки бьет не сразу */
+    clap(delay = 0) {
+      const c = ready(); if (!c) return;
+      const knock = (t, vol) => {
+        const s = noise(c, .07, 6);
+        const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = .9;
+        bp.frequency.value = 2300;
+        const g = c.createGain();
+        g.gain.setValueAtTime(vol, t);
+        g.gain.exponentialRampToValueAtTime(.0001, t + .07);
+        s.connect(bp).connect(g).connect(c.destination); s.start(t);
+        const o = c.createOscillator(); o.type = 'triangle';        // «тело» доски
+        o.frequency.setValueAtTime(260, t);
+        o.frequency.exponentialRampToValueAtTime(120, t + .06);
+        const og = c.createGain();
+        og.gain.setValueAtTime(vol * .9, t);
+        og.gain.exponentialRampToValueAtTime(.0001, t + .08);
+        o.connect(og).connect(c.destination); o.start(t); o.stop(t + .09);
+      };
+      const t0 = c.currentTime + delay;
+      knock(t0, .55);
+      knock(t0 + .11, .12);
+    },
     /* лопнувший пузырь */
     pop() {
       const c = ready(); if (!c) return;
@@ -2489,7 +2513,7 @@ document.querySelectorAll('[data-scene]').forEach(root => {
 
 /* На телефоне события наведения не происходит вовсе — поэтому там
    звук идет на касание. Мышь при этом не должна щелкать дважды. */
-document.querySelectorAll('.srv__row, .soc, .lang a, .filt button, .fstep, .rail a, .focus, .clap__body').forEach(el => {
+document.querySelectorAll('.srv__row, .soc, .lang a, .filt button, .fstep, .rail a, .focus').forEach(el => {
   el.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') sound.tick(); });
 });
 
@@ -2592,19 +2616,26 @@ renderWorks();
 /* ---------- хлопушка щелкает один раз, когда доезжает до экрана ---------- */
 (() => {
   const clap = document.querySelector('.clap');
-  if (!clap || REDUCED) return;
+  if (!clap) return;
   const stick = clap.querySelector('.clap__stick');
   /* перезапуск анимации: снимаем класс, заставляем браузер пересчитать, возвращаем */
   const play = () => {
+    if (REDUCED) return;
     clap.classList.remove('snap');
     void stick.getBoundingClientRect();
     clap.classList.add('snap');
   };
-  /* хлопает каждый раз, когда доезжает до экрана, а не только в первый */
-  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) play(); }),
+  /* рукой — со звуком: планка доходит до доски на 46% из 0,72 с,
+     щелчок ставим на этот момент. Без анимации — щелкаем сразу */
+  const byHand = () => { play(); sound.clap(REDUCED ? 0 : .33); };
+  /* сама при прокрутке хлопает молча, как пузырь: звук только на действие */
+  if (!REDUCED) new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) play(); }),
                            {threshold: .45}).observe(clap);
-  /* и когда на нее попадает курсор */
-  clap.querySelector('.clap__body').addEventListener('pointerenter', play);
+  /* курсор наехал — хлопнула; клик или касание — тоже, и на телефоне */
+  let last = 0;
+  const once = () => { const n = performance.now(); if (n - last > 400) { last = n; byHand(); } };
+  clap.querySelector('.clap__body').addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') once(); });
+  clap.addEventListener('click', once);
 })();
 
 /* ---------- боковой рейл: появляется, когда первый экран уехал ---------- */
