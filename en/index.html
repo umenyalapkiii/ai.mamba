@@ -847,6 +847,19 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
   .win__t{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){.win__seal{transition:none}}
+/* низкий экран телефона (iPhone SE с панелями браузера): подпись плотнее,
+   чтобы окно проекта с кадром влезало в экран целиком */
+@media (max-width:899px) and (max-height:640px){
+  .modal__info{padding:12px 14px}
+  .modal__info h3{font-size:19px;margin-bottom:6px}
+  .modal__sub{margin-bottom:8px}
+  .modal__desc{font-size:13.5px;line-height:1.5;margin-bottom:10px}
+  .win{margin-bottom:10px;padding:8px 11px}
+  .win__seal{width:30px;height:30px}
+  .win__t{font-size:12px;line-height:1.4}
+  .meta{gap:4px}
+}
+
 .meta{display:grid;gap:7px}
 .meta__row{display:grid;grid-template-columns:96px 1fr;gap:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
 .meta__k{color:var(--muted-dim)}
@@ -2143,9 +2156,29 @@ function fitModal() {
   };
   box.classList.toggle('is-land', wide && modalAr >= 1);
   box.classList.toggle('is-port', wide && modalAr < 1);
-  if (!wide || !modal.classList.contains('open')) return;
+  if (!modal.classList.contains('open')) return;
   const pad = parseFloat(getComputedStyle(modal).paddingTop) || 24;
   const availH = innerHeight - pad * 2, availW = innerWidth - pad * 2;
+  /* телефон: кадр сверху, подпись снизу — и все вместе в один экран.
+     Высокий кадр (9:16, 4:5) на всю ширину выталкивал подпись за край.
+     Теперь окно и подпись остаются во всю ширину (так текст ниже всего),
+     а кадр уменьшается по центру ровно настолько, чтобы подпись влезла.
+     Крупнее — кнопкой полного экрана в самом плеере */
+  if (!wide) {
+    box.style.width = '';
+    mMedia.style.width = ''; mMedia.style.marginInline = '';
+    /* окно не выше 94% экрана (max-height в CSS) */
+    const H = Math.min(availH, innerHeight * .94) - 2;
+    const mh = H - info.offsetHeight;
+    const full = mMedia.offsetWidth;
+    if (full / modalAr > mh) {
+      mMedia.style.width = Math.max(120, Math.floor(mh * modalAr)) + 'px';
+      mMedia.style.marginInline = 'auto';
+    }
+    return;
+  }
+  box.style.width = '';
+  mMedia.style.width = ''; mMedia.style.marginInline = '';
   let land = modalAr >= 1;
   if (land) {
     /* ширина зависит от высоты подписи, а высота подписи — от ширины:
