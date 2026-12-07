@@ -1,18 +1,18 @@
 название: Nina Kraviz · Frenchman
 название en: Nina Kraviz · Frenchman
-тег: концепт · музыка · реализм
-тег en: concept · music · live action
+тег: концепт · музыка · эксперимент
+тег en: concept · music · experimental
 год: 2026
-жанр: music
+жанр: music, creative
 формат: 9/16
 широкая: 
 роль: идея, режиссура, монтаж
 стек:
 клиент:
 длительность: 0:18
-описание: Frenchman, каким я его чувствую. Неофициальный фан-концепт к выходу трека, сделано с ИИ
-описание en: Frenchman, the way I feel it. An unofficial AI fan concept for the track release
+описание: Андеграундный концепт к выходу техно-трека. Low-res · ЭЛТ-телевизор · строки развертки · скрытая камера с рук · старая оптика · зерно · неофициально
+описание en: An underground concept for a techno track release. Low-res · CRT TV · scanlines · hidden handheld camera · vintage optics · grain · unofficial
 телефон: 5
-подзаголовок: Музыкальный фан-концепт
-подзаголовок en: Music fan concept
+подзаголовок: Андеграундный музыкальный концепт
+подзаголовок en: Underground music concept
 колонка: 3

@@ -666,20 +666,21 @@
     "folder": "works/11-нина-кравиц-frenchman",
     "type": "video",
     "title": "Nina Kraviz · Frenchman",
-    "sub": "Музыкальный фан-концепт",
-    "desc": "Frenchman, каким я его чувствую. Неофициальный фан-концепт к выходу трека, сделано с ИИ",
+    "sub": "Андеграундный музыкальный концепт",
+    "desc": "Андеграундный концепт к выходу техно-трека. Low-res · ЭЛТ-телевизор · строки развертки · скрытая камера с рук · старая оптика · зерно · неофициально",
     "win": "",
     "role": "идея, режиссура, монтаж",
     "stack": "",
     "year": "2026",
     "client": "",
     "category": "",
-    "genre": "music",
+    "genre": "music, creative",
     "genres": [
-      "music"
+      "music",
+      "creative"
     ],
-    "tag": "концепт · музыка · реализм",
-    "tag_en": "concept · music · live action",
+    "tag": "концепт · музыка · эксперимент",
+    "tag_en": "concept · music · experimental",
     "focus": "",
     "wide": false,
     "wspan": 0,
@@ -690,8 +691,8 @@
     "link": "",
     "en": {
       "title": "Nina Kraviz · Frenchman",
-      "sub": "Music fan concept",
-      "desc": "Frenchman, the way I feel it. An unofficial AI fan concept for the track release"
+      "sub": "Underground music concept",
+      "desc": "An underground concept for a techno track release. Low-res · CRT TV · scanlines · hidden handheld camera · vintage optics · grain · unofficial"
     },
     "photos": [],
     "photosAr": [],
@@ -737,20 +738,21 @@
     "folder": "works/12-нина-кравиц-frenchman-синий",
     "type": "video",
     "title": "Nina Kraviz · Frenchman",
-    "sub": "Музыкальный фан-концепт, синяя версия",
-    "desc": "Frenchman, каким я его чувствую. Неофициальный фан-концепт к выходу трека, сделано с ИИ",
+    "sub": "Андеграундный музыкальный концепт",
+    "desc": "Андеграундный концепт к выходу техно-трека. Low-res · двойная экспозиция · смаз в движении · скрытая камера с рук · старая оптика · зерно · неофициально",
     "win": "",
     "role": "идея, режиссура, монтаж",
     "stack": "",
     "year": "2026",
     "client": "",
     "category": "",
-    "genre": "music",
+    "genre": "music, creative",
     "genres": [
-      "music"
+      "music",
+      "creative"
     ],
-    "tag": "концепт · музыка · реализм",
-    "tag_en": "concept · music · live action",
+    "tag": "концепт · музыка · эксперимент",
+    "tag_en": "concept · music · experimental",
     "focus": "",
     "wide": false,
     "wspan": 0,
@@ -761,8 +763,8 @@
     "link": "",
     "en": {
       "title": "Nina Kraviz · Frenchman",
-      "sub": "Music fan concept, blue version",
-      "desc": "Frenchman, the way I feel it. An unofficial AI fan concept for the track release"
+      "sub": "Underground music concept",
+      "desc": "An underground concept for a techno track release. Low-res · double exposure · motion blur · hidden handheld camera · vintage optics · grain · unofficial"
     },
     "photos": [],
     "photosAr": [],
