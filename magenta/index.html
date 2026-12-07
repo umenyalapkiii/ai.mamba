@@ -1237,9 +1237,9 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 }
 @keyframes focusnudge{0%,100%{translate:0 5px;opacity:.3}50%{translate:0 -2px;opacity:1}}
 .focus:hover .focus__a,.focus:focus-visible .focus__a{animation:none;opacity:0}
-/* двум нижним строкам списка оставляем место под стикер */
+/* двум нижним строкам списка оставляем место под стикер (последний ребенок — сам стикер, поэтому -n+3) */
 @media(min-width:1001px){
-  .srv__row:nth-last-child(-n+2) .srv__d{padding-right:clamp(172px,15vw,212px)}
+  .srv__row:nth-last-child(-n+3) .srv__d{padding-right:clamp(172px,15vw,212px)}
 }
 @media(max-width:1000px){
   .focus{position:relative;right:auto;bottom:auto;margin:clamp(24px,3vw,34px) auto 0;width:min(100%,196px)}
@@ -1613,13 +1613,6 @@ footer{color:rgba(242,237,239,.4)}
       </div>
       <div class="srv__row">
         <span class="srv__n">05</span>
-        <span class="srv__t" data-ru="айдентика" data-en="identity">айдентика</span>
-        <span class="srv__d"
-          data-ru="логотипы · брендбуки · фирменный стиль · персонажи и маскоты"
-          data-en="logos · brand books · visual identity · characters and mascots">логотипы · брендбуки · фирменный стиль · персонажи и маскоты</span>
-      </div>
-      <div class="srv__row">
-        <span class="srv__n">06</span>
         <span class="srv__t" data-ru="искусству" data-en="art">искусству</span>
         <span class="srv__d"
           data-ru="экспериментальные работы · видеоарт · мини-фильмы · коллаборации"
