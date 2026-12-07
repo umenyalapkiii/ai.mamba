@@ -660,5 +660,137 @@
       ]
     },
     "ratio": "173/100"
+  },
+  {
+    "slug": "nina-kravits-frenchman",
+    "folder": "works/11-нина-кравиц-frenchman",
+    "type": "video",
+    "title": "Nina Kraviz · Frenchman",
+    "sub": "Музыкальный фан-концепт",
+    "desc": "Frenchman, каким я его чувствую. Неофициальный фан-концепт к выходу трека, сделано с ИИ",
+    "win": "",
+    "role": "идея, режиссура, монтаж",
+    "stack": "",
+    "year": "2026",
+    "client": "",
+    "category": "",
+    "genre": "music",
+    "genres": [
+      "music"
+    ],
+    "tag": "концепт · музыка · реализм",
+    "tag_en": "concept · music · live action",
+    "focus": "",
+    "wide": false,
+    "wspan": 0,
+    "hero": false,
+    "col": "3",
+    "morder": "5",
+    "mratio": "",
+    "link": "",
+    "en": {
+      "title": "Nina Kraviz · Frenchman",
+      "sub": "Music fan concept",
+      "desc": "Frenchman, the way I feel it. An unofficial AI fan concept for the track release"
+    },
+    "photos": [],
+    "photosAr": [],
+    "hasCase": false,
+    "video": "works/11-нина-кравиц-frenchman/video.mp4?v=1796680644",
+    "videoAr": 0.5625,
+    "preview": "works/11-нина-кравиц-frenchman/preview.mp4?v=1796680712",
+    "poster": "works/11-нина-кравиц-frenchman/cover.webp?v=1796680920",
+    "posterAr": 0.5524,
+    "dur": "0:18",
+    "live": {
+      "grain": true,
+      "size": [
+        938,
+        1698
+      ],
+      "parts": [
+        {
+          "src": "works/11-нина-кравиц-frenchman/cover.webp",
+          "fx": "tvroll",
+          "box": [
+            0,
+            0,
+            938,
+            1698
+          ]
+        },
+        {
+          "fx": "tv",
+          "box": [
+            0,
+            0,
+            938,
+            1698
+          ]
+        }
+      ]
+    },
+    "ratio": "9/16"
+  },
+  {
+    "slug": "nina-kravits-frenchman-siniy",
+    "folder": "works/12-нина-кравиц-frenchman-синий",
+    "type": "video",
+    "title": "Nina Kraviz · Frenchman",
+    "sub": "Музыкальный фан-концепт, синяя версия",
+    "desc": "Frenchman, каким я его чувствую. Неофициальный фан-концепт к выходу трека, сделано с ИИ",
+    "win": "",
+    "role": "идея, режиссура, монтаж",
+    "stack": "",
+    "year": "2026",
+    "client": "",
+    "category": "",
+    "genre": "music",
+    "genres": [
+      "music"
+    ],
+    "tag": "концепт · музыка · реализм",
+    "tag_en": "concept · music · live action",
+    "focus": "",
+    "wide": false,
+    "wspan": 0,
+    "hero": false,
+    "col": "4",
+    "morder": "11",
+    "mratio": "",
+    "link": "",
+    "en": {
+      "title": "Nina Kraviz · Frenchman",
+      "sub": "Music fan concept, blue version",
+      "desc": "Frenchman, the way I feel it. An unofficial AI fan concept for the track release"
+    },
+    "photos": [],
+    "photosAr": [],
+    "hasCase": false,
+    "video": "works/12-нина-кравиц-frenchman-синий/video.mp4?v=1796680657",
+    "videoAr": 0.5625,
+    "preview": "works/12-нина-кравиц-frenchman-синий/preview.mp4?v=1796680721",
+    "poster": "works/12-нина-кравиц-frenchman-синий/cover.webp?v=1796680635",
+    "posterAr": 0.5625,
+    "dur": "0:08",
+    "live": {
+      "size": [
+        945,
+        1680
+      ],
+      "parts": [
+        {
+          "src": "works/12-нина-кравиц-frenchman-синий/_live-noface.webp",
+          "fx": "expo",
+          "box": [
+            240,
+            340,
+            945,
+            1140
+          ]
+        }
+      ]
+    },
+    "ratio": "9/16"
   }
 ]

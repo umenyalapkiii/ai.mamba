@@ -1,0 +1,6 @@
+{
+ "size": [945, 1680],
+ "parts": [
+  {"src": "_live-noface.webp", "fx": "expo", "box": [240, 340, 945, 1140]}
+ ]
+}

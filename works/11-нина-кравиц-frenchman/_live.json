@@ -1,0 +1,8 @@
+{
+ "grain": true,
+ "size": [938, 1698],
+ "parts": [
+  {"src": "cover.webp", "fx": "tvroll", "box": [0, 0, 938, 1698]},
+  {"fx": "tv", "box": [0, 0, 938, 1698]}
+ ]
+}

@@ -500,6 +500,29 @@ section{scroll-margin-top:calc(var(--nav-h) + 10px)}
 /* глаз на рукояти: закрытое веко мелькает на долю секунды раз в 4,5 с */
 .fx-blink{opacity:0;animation:blink 4.5s steps(1) infinite}
 @keyframes blink{0%,91%{opacity:0} 92%,95%{opacity:1} 96%,100%{opacity:0}}
+/* Нина на кровати: строки телека медленно ползут вниз, раз в 6 с проходит
+   полоса помехи — светлеет и дергает строки кадра вбок, как рябь на кинескопе.
+   Полоса (::after) и сдвинутая копия кадра (tvroll) идут по одному таймингу */
+.fx-tv{position:absolute;pointer-events:none;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.32) 0 1px,rgba(0,0,0,0) 1px 3px);
+  animation:tvlines 8s linear infinite}
+@keyframes tvlines{to{background-position:0 48px}}
+.fx-tv::after{content:"";position:absolute;left:0;right:0;top:0;height:14%;mix-blend-mode:screen;
+  background:linear-gradient(180deg,rgba(255,255,255,0),rgba(220,255,250,.16) 40%,rgba(255,255,255,.26) 52%,rgba(255,255,255,0));
+  transform:translateY(-100%);animation:tvband 6s linear infinite}
+@keyframes tvband{0%{transform:translateY(-100%)} 42%{transform:translateY(715%)} 42.01%,100%{transform:translateY(715%)}}
+.fx-tvroll{clip-path:inset(100% 0 0 0);filter:brightness(1.1) saturate(1.15);
+  animation:tvroll 6s linear infinite,tvjit .24s steps(1) infinite}
+@keyframes tvroll{
+  0%{clip-path:inset(-14% 0 100% 0)} 42%{clip-path:inset(100% 0 -14% 0)}
+  42.01%,100%{clip-path:inset(100% 0 0 0)}
+}
+@keyframes tvjit{0%{transform:translateX(1.1%)} 25%{transform:translateX(-.7%)} 50%{transform:translateX(.4%)} 75%{transform:translateX(-1.3%)}}
+/* Нина в синем: большое лицо двойной экспозиции то тает, то проявляется —
+   поверх лежит тот же кадр без лица, и его прозрачность ходит волнами:
+   сначала лицо гаснет наполовину, возвращается, потом почти исчезает */
+.fx-expo{opacity:0;animation:expo 14s ease-in-out infinite}
+@keyframes expo{0%,100%{opacity:0} 22%{opacity:.55} 40%{opacity:.06} 68%{opacity:.9} 84%{opacity:.35}}
 /* пока идет ролик, слои не нужны: он их закрывает, а анимация впустую ест батарею */
 .card:hover .card__live *,.card:hover .card__live *::before,.card:hover .card__live *::after,
 .card:hover .card__snow i{animation-play-state:paused}
