@@ -10,8 +10,8 @@
 стек:
 клиент:
 длительность: 0:08
-описание: Андеграундный концепт к выходу техно-трека Нины Кравиц — Frenchman. Low-res · старая оптика · двойная экспозиция · смаз в движении
-описание en: An underground concept for the release of Nina Kraviz's techno track Frenchman. Low-res · vintage optics · double exposure · motion blur
+описание: Андеграундный концепт к выходу техно-трека Нины Кравиц — Frenchman. Low-res · старая оптика
+описание en: An underground concept for the release of Nina Kraviz's techno track Frenchman. Low-res · vintage optics
 телефон: 11
 подзаголовок: Андеграундный музыкальный концепт
 подзаголовок en: Underground music concept
