@@ -311,7 +311,7 @@
     "wide": false,
     "wspan": 0,
     "hero": false,
-    "col": "2",
+    "col": "1",
     "morder": "10",
     "mratio": "",
     "link": "",
@@ -389,6 +389,78 @@
       ]
     },
     "ratio": "4/5"
+  },
+  {
+    "slug": "nina-kravits-frenchman",
+    "folder": "works/05-нина-кравиц-frenchman",
+    "type": "video",
+    "title": "Nina Kraviz · Frenchman",
+    "sub": "Андеграундный музыкальный концепт",
+    "desc": "Андеграундный концепт к выходу техно-трека. Low-res · ЭЛТ-телевизор · строки развертки · скрытая камера с рук · старая оптика · зерно · неофициально",
+    "win": "",
+    "role": "идея, режиссура, монтаж",
+    "stack": "",
+    "year": "2026",
+    "client": "",
+    "category": "",
+    "genre": "music, creative",
+    "genres": [
+      "music",
+      "creative"
+    ],
+    "tag": "концепт · музыка · эксперимент",
+    "tag_en": "concept · music · experimental",
+    "focus": "",
+    "wide": false,
+    "wspan": 0,
+    "hero": false,
+    "col": "2",
+    "morder": "5",
+    "mratio": "",
+    "link": "",
+    "en": {
+      "title": "Nina Kraviz · Frenchman",
+      "sub": "Underground music concept",
+      "desc": "An underground concept for a techno track release. Low-res · CRT TV · scanlines · hidden handheld camera · vintage optics · grain · unofficial"
+    },
+    "photos": [],
+    "photosAr": [],
+    "hasCase": false,
+    "video": "works/05-нина-кравиц-frenchman/video.mp4?v=1796680644",
+    "videoAr": 0.5625,
+    "preview": "works/05-нина-кравиц-frenchman/preview.mp4?v=1796680712",
+    "poster": "works/05-нина-кравиц-frenchman/cover.webp?v=1796680920",
+    "posterAr": 0.5524,
+    "dur": "0:18",
+    "live": {
+      "grain": true,
+      "size": [
+        938,
+        1698
+      ],
+      "parts": [
+        {
+          "src": "works/05-нина-кравиц-frenchman/cover.webp",
+          "fx": "tvroll",
+          "box": [
+            0,
+            0,
+            938,
+            1698
+          ]
+        },
+        {
+          "fx": "tv",
+          "box": [
+            0,
+            0,
+            938,
+            1698
+          ]
+        }
+      ]
+    },
+    "ratio": "9/16"
   },
   {
     "slug": "mety-petr-osipov",
@@ -502,7 +574,7 @@
     "wide": false,
     "wspan": 0,
     "hero": false,
-    "col": "1",
+    "col": "3",
     "morder": "8",
     "mratio": "",
     "link": "",
@@ -620,9 +692,9 @@
     "tag_en": "commercial · cinematic · beauty · live action",
     "focus": "",
     "wide": true,
-    "wspan": 3,
+    "wspan": 2,
     "hero": false,
-    "col": "3",
+    "col": "4",
     "morder": "1",
     "mratio": "4/3",
     "link": "",
@@ -662,78 +734,6 @@
     "ratio": "173/100"
   },
   {
-    "slug": "nina-kravits-frenchman",
-    "folder": "works/11-нина-кравиц-frenchman",
-    "type": "video",
-    "title": "Nina Kraviz · Frenchman",
-    "sub": "Андеграундный музыкальный концепт",
-    "desc": "Андеграундный концепт к выходу техно-трека. Low-res · ЭЛТ-телевизор · строки развертки · скрытая камера с рук · старая оптика · зерно · неофициально",
-    "win": "",
-    "role": "идея, режиссура, монтаж",
-    "stack": "",
-    "year": "2026",
-    "client": "",
-    "category": "",
-    "genre": "music, creative",
-    "genres": [
-      "music",
-      "creative"
-    ],
-    "tag": "концепт · музыка · эксперимент",
-    "tag_en": "concept · music · experimental",
-    "focus": "",
-    "wide": false,
-    "wspan": 0,
-    "hero": false,
-    "col": "3",
-    "morder": "5",
-    "mratio": "",
-    "link": "",
-    "en": {
-      "title": "Nina Kraviz · Frenchman",
-      "sub": "Underground music concept",
-      "desc": "An underground concept for a techno track release. Low-res · CRT TV · scanlines · hidden handheld camera · vintage optics · grain · unofficial"
-    },
-    "photos": [],
-    "photosAr": [],
-    "hasCase": false,
-    "video": "works/11-нина-кравиц-frenchman/video.mp4?v=1796680644",
-    "videoAr": 0.5625,
-    "preview": "works/11-нина-кравиц-frenchman/preview.mp4?v=1796680712",
-    "poster": "works/11-нина-кравиц-frenchman/cover.webp?v=1796680920",
-    "posterAr": 0.5524,
-    "dur": "0:18",
-    "live": {
-      "grain": true,
-      "size": [
-        938,
-        1698
-      ],
-      "parts": [
-        {
-          "src": "works/11-нина-кравиц-frenchman/cover.webp",
-          "fx": "tvroll",
-          "box": [
-            0,
-            0,
-            938,
-            1698
-          ]
-        },
-        {
-          "fx": "tv",
-          "box": [
-            0,
-            0,
-            938,
-            1698
-          ]
-        }
-      ]
-    },
-    "ratio": "9/16"
-  },
-  {
     "slug": "nina-kravits-frenchman-siniy",
     "folder": "works/12-нина-кравиц-frenchman-синий",
     "type": "video",
@@ -757,7 +757,7 @@
     "wide": false,
     "wspan": 0,
     "hero": false,
-    "col": "4",
+    "col": "1",
     "morder": "11",
     "mratio": "",
     "link": "",
