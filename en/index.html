@@ -1373,10 +1373,32 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 .cert-lb{position:fixed;inset:0;z-index:9999;display:none;place-items:center;padding:4vmin;
   background:rgba(6,6,8,.88);backdrop-filter:blur(6px);cursor:zoom-out}
 .cert-lb.open{display:grid}
-.cert-lb img{max-width:min(1200px,94vw);max-height:88vh;width:auto;height:auto;border-radius:10px;
+.cert-lb__box{position:relative;cursor:default;width:min(1180px,100%);max-height:92vh;overflow:auto;
+  display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:clamp(20px,3vw,48px);align-items:center;
+  padding:clamp(24px,3vw,44px);background:linear-gradient(160deg,#18181D,#0E0E11);border:1px solid var(--line);
   box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.cert-lb__x{position:absolute;top:8px;right:10px;width:40px;height:40px;border:0;background:none;cursor:pointer;
+  color:var(--cream);font:300 30px/1 var(--mono);opacity:.7;transition:opacity .2s,color .2s}
+.cert-lb__x:hover{opacity:1;color:#D6FF48}
+.cert-lb__k{font-family:var(--mono);font-size:clamp(11px,.95vw,14px);letter-spacing:.24em;text-transform:uppercase;color:#D6FF48}
+.cert-lb h4{margin:12px 0 16px;font-family:var(--display);font-weight:700;text-transform:uppercase;
+  font-size:clamp(28px,3vw,48px);line-height:.95;color:var(--cream)}
+.cert-lb p{margin:0;max-width:40ch;font-size:clamp(14.5px,1.12vw,17px);line-height:1.5;color:#C9C8C3}
+.cert-lb p a{color:#D6FF48;text-decoration:underline;text-underline-offset:3px}
+.cert-lb p a:hover{color:var(--cream)}
+.cert-lb ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cert-lb li{font-family:var(--mono);font-size:clamp(12px,1vw,14px);letter-spacing:.06em;line-height:1;padding:8px 10px;
+  border:2px solid #D6FF48;color:var(--cream)}
+.cert-lb img{display:block;width:100%;height:auto;border-radius:10px;rotate:-2deg;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+@media(max-width:760px){
+  .cert-lb{padding:12px}
+  .cert-lb__box{grid-template-columns:1fr;gap:18px;padding:22px 18px 20px;max-height:94vh}
+  .cert-lb img{order:-1;rotate:0deg;margin-top:26px}
+  .cert-lb h4{font-size:clamp(24px,7vw,30px);margin:8px 0 10px}
+  .cert-lb ul{margin-top:14px}
+}
 /* наклейка-сертификат в «обо мне»: темная, на желтом скотче, под подписью «это я», над лентой */
-.cert-stk{position:absolute;z-index:3;right:clamp(16px,6vw,110px);width:clamp(190px,15vw,224px);
+.cert-stk{position:absolute;z-index:3;right:clamp(12px,calc(12vw - 90px),110px);width:clamp(190px,15vw,224px);
   bottom:calc(100% - var(--photo-h,460px) * .9 + clamp(40px,3.6vw,60px));
   display:block;padding:7px 7px 0;rotate:5deg;text-decoration:none;
   background:linear-gradient(160deg,#22222A,#0F0F12);outline:1px solid #2E2E35;box-shadow:0 18px 40px rgba(0,0,0,.55);
@@ -1386,7 +1408,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
   background:rgba(237,173,34,.9)}
 .cert-stk img{display:block;width:100%;height:auto;border-radius:3px}
 .cert-stk span{display:block;padding:10px 6px 11px;text-align:center;font-family:var(--mono);
-  font-size:clamp(9px,.72vw,10.5px);line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:#D6FF48}
+  font-size:clamp(9px,.72vw,10.5px);line-height:1.45;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;color:#D6FF48}
 @media(max-width:1000px){
   .cert-stk{position:relative;right:auto;bottom:auto;grid-column:1;justify-self:center;width:min(240px,64vw);margin:14px 0 0}
 }
@@ -1554,7 +1576,7 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
       </div>
       </figure>
       <p class="ab-me"><i class="ab-me__arrow" aria-hidden="true"></i><span>that’s me</span><span>my name is Anastasia</span></p>
-      <a class="cert-stk cert-open" href="../assets/cert/higgsfield-xr-realistic-ai-video.webp"><img src="../assets/cert/higgsfield-xr-realistic-ai-video.webp" alt="Higgsfield × XR School — Realistic AI Video" loading="lazy"><span>Higgsfield confirms my qualification</span></a>
+      <a class="cert-stk cert-open" href="../assets/cert/higgsfield-xr-realistic-ai-video.webp"><img src="../assets/cert/higgsfield-xr-realistic-ai-video.webp" alt="Higgsfield × XR School — Realistic AI Video" loading="lazy"><span>qualification confirmed by<br>Higgsfield</span></a>
       <div class="ab-tape" aria-hidden="true"><div class="ab-tape__track"><div class="ab-tape__g"><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span></div><div class="ab-tape__g"><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span><span class="t">tech</span><span class="x">×</span><span class="t">business</span><span class="x">×</span><span class="t">art</span><span class="x">×</span></div></div></div>
     </div>
 
@@ -2724,13 +2746,24 @@ renderWorks();
   spy();
 })();
 </script>
-<div class="cert-lb" id="certLb" aria-hidden="true"><img src="../assets/cert/higgsfield-xr-realistic-ai-video.webp" alt="Higgsfield × XR School — Realistic AI Video" loading="lazy"></div>
+<div class="cert-lb" id="certLb" role="dialog" aria-modal="true" aria-label="Higgsfield × XR School — Realistic AI Video">
+  <div class="cert-lb__box">
+    <button class="cert-lb__x" type="button" aria-label="Close">×</button>
+    <div class="cert-lb__txt">
+      <span class="cert-lb__k">higgsfield × xr school</span>
+      <h4>Qualification confirmed by Higgsfield</h4>
+      <p><a href="https://higgsfield.ai/?fpr=anastasia-c1f677" target="_blank" rel="noopener">Higgsfield</a> is one of the world’s largest AI video platforms</p>
+      <ul><li>30M+ creators</li><li>238 countries</li><li>390 of the Fortune 500</li></ul>
+    </div>
+    <img src="../assets/cert/higgsfield-xr-realistic-ai-video.webp" alt="Higgsfield × XR School — Realistic AI Video" loading="lazy">
+  </div>
+</div>
 <script>
 /* сертификат: открыть крупно; строка тянется по тегам, когда они переносятся */
 (()=>{const lb=document.getElementById('certLb');
 document.addEventListener('click',e=>{const t=e.target.closest('.cert-open');
  if(t){e.preventDefault();lb.classList.add('open');return}
- if(e.target.closest('#certLb'))lb.classList.remove('open')});
+ if(e.target===lb||e.target.closest('.cert-lb__x'))lb.classList.remove('open')});
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
 const f=document.querySelector('.fmt');if(!f)return;
 const chk=()=>{const k=[...f.children];f.classList.toggle('is-wrapped',k.length>1&&k[k.length-1].offsetTop>k[0].offsetTop+2)};
