@@ -16,3 +16,5 @@
 подзаголовок: Андеграундный музыкальный концепт
 подзаголовок en: Underground music concept
 колонка: 1
+достижение: Лайк от Нины Кравиц @ninakraviz
+достижение en: Liked by Nina Kraviz @ninakraviz
