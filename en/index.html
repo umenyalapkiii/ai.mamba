@@ -259,6 +259,7 @@ main,footer{position:relative;z-index:1}
   font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
   color:var(--muted-dim);
 }
+.hud[hidden]{display:none}
 .hud b{color:var(--yellow);font-weight:500}
 .hud__deadline{display:flex;align-items:center;gap:9px;flex:1 1 200px;min-width:150px}
 .hud__bar{flex:1 1 auto;height:4px;background:#17171B;position:relative;overflow:hidden}
@@ -1455,7 +1456,9 @@ footer a:hover{color:var(--yellow);border-bottom-color:var(--yellow-dim)}
 <div class="wrap">
 
   <!-- ===================== ПЕРВЫЙ ЭКРАН ===================== -->
-  <div class="hud">
+  <!-- Полоска «читы: вкл / дедлайн» скрыта 19.12.2026 по просьбе Анастасии (читалась как лишний шум).
+       Вернуть: убрать атрибут hidden у div.hud ниже, первый экран сам опустится обратно. -->
+  <div class="hud" hidden>
     <span>cheats: <b>on</b></span>
     <span class="hud__deadline">
       <span>deadline</span>
